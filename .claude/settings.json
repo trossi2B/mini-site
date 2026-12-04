@@ -6,5 +6,10 @@
       "Read(./.env.*)",
       "mcp__*"
     ]
+  },
+  "sandbox": {
+    "filesystem": {
+      "denyRead": ["~/Secrets"]
+    }
   }
 }

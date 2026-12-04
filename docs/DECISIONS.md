@@ -47,3 +47,7 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 - **Prix au format « 1,30 € la pièce » : virgule, deux décimales, espace insécable avant €, unité indiquée (la pièce, la part, le poids).** Raison : usage français, et l'unité évite toute ambiguïté sur ce que couvre le prix.
 - **Chaque produit : nom et prix sur une ligne, une phrase de description dessous ; liste par catégorie, sans tableau.** Raison : lisible à 375 px (le prix passe sous le nom si la ligne est trop longue), CSS minimal.
 - **Lien vers Produits dans la navigation seulement, pas dans le texte de l'accueil.** Raison : conforme au plan, une seule façon de naviguer à maintenir.
+
+## 2026-12-04 — Bac à sable
+
+- **`.claude/settings.json` : `sandbox.filesystem.denyRead` sur `~/Secrets`.** Le bac à sable local et son mode strict sont activés dans l'application (Paramètres > Code), pas dans ce dépôt : sans eux, denyRead n'a aucun effet. Le test T6, fait bac à sable éteint, a montré que la règle Read(~/Secrets/**) seule ne bloque pas un script python3 lancé depuis le Terminal. D'après la documentation (page Sandboxing), bac à sable actif, les règles Read refusées sont reprises par le bac à sable ; denyRead double cette protection de façon explicite et visible dans le diff. La règle Read reste nécessaire pour l'outil Read, que le bac à sable ne couvre pas. À confirmer par le test T6 bis.
