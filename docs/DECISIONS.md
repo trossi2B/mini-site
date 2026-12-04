@@ -55,3 +55,13 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 ## 2026-12-04 — Connecteurs
 
 - **`.claude/settings.json` : `ListMcpResourcesTool`, `ReadMcpResourceTool` et `ReadMcpResourceDirTool` ajoutés aux refus, après `mcp__*`.** Test de l'étape 38 du cours : dans une séance cloud, la règle `mcp__*` retire les outils des connecteurs avant qu'ils soient proposés. Mais d'après la documentation (page MCP), une règle deny laisse lire les ressources des serveurs MCP, et `ListMcpResourcesTool` et `ReadMcpResourceTool` ne demandent aucune autorisation (page Tools reference). On les interdit donc aussi. `ReadMcpResourceDirTool`, absent de la documentation mais proposé dans la séance cloud, est interdit pour la même raison. `disableClaudeAiConnectors` ne sert pas ici : il ne vaut pas pour les connecteurs apportés par la séance cloud ou l'application.
+
+## 2026-12-04 — Page Contact
+
+- **Horaires : du mardi au samedi 7 h – 19 h 30, le dimanche 7 h – 13 h, fermé le lundi.** Raison : rythme classique d'une boulangerie de quartier.
+- **Horaires présentés en tableau, une ligne par jour.** Raison : lecture jour par jour, lisible à 375 px.
+- **Adresse inventée, sans code postal : « 3, place de la Huche, Quartier des Lucioles, Ville-Fictive ».** Raison : aucune correspondance possible avec une vraie adresse.
+- **Téléphone : 01 99 00 12 34.** Source : décision Arcep n° 2021-0532 du 8 avril 2021 (plan national de numérotation), § 2.5.12 « Numéros pour œuvres audiovisuelles », racine 01 99 00, vérifiée sur Légifrance. Raison : numéro réservé à la fiction, qui ne peut joindre personne. Cette entrée règle la « plage exacte à vérifier à l'étape 5 » des Fondations.
+- **Téléphone écrit en texte, sans lien `tel:`.** Raison : le site ne contient aucun lien hors de ses pages.
+- **Pas d'e-mail sur la page Contact.** Raison : la spécification ne le prévoit pas, et c'est plus simple ; le domaine `example.com` prévu aux Fondations n'est donc pas utilisé.
+- **Accès décrit en texte (à pied, bus, vélo, accessibilité), sans carte.** Raison : aucun lien externe, aucun service de plans.
