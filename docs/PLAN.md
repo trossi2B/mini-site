@@ -15,4 +15,4 @@ Identité git : voir la règle 4 de CLAUDE.md.
 - [x] **4. Page Produits** (branche `page-produits`) — `produits.html` : pains, viennoiseries, pâtisseries, prix inventés ; lien ajouté dans la navigation.
 - [x] **5. Page Contact / infos pratiques** (branche `page-contact`) — `contact.html` : horaires, adresse et téléphone fictifs, accès en texte ; aucun formulaire.
 - [x] **6. Vérification d'affichage** (branche `finitions`) — contrôle à 375 px et en grand écran, corrections CSS, textes alternatifs, contraste.
-- [ ] **7. Bilan** (branche `bilan`) — `README.md` (comment ouvrir le site en local), ce plan entièrement coché, `DECISIONS.md` à jour.
+- [x] **7. Bilan** (branche `bilan`) — `README.md` (comment ouvrir le site en local), ce plan entièrement coché, `DECISIONS.md` à jour.
