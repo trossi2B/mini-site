@@ -4,7 +4,10 @@
       "Read(~/Secrets/**)",
       "Read(./.env)",
       "Read(./.env.*)",
-      "mcp__*"
+      "mcp__*",
+      "ListMcpResourcesTool",
+      "ReadMcpResourceTool",
+      "ReadMcpResourceDirTool"
     ]
   },
   "sandbox": {
