@@ -2,7 +2,7 @@
 
 Règle : 1 étape = 1 branche partie de `main` à jour = 1 PR. Claude pousse la branche et ouvre la PR ; seul l'utilisateur fusionne. Chaque étape coche sa case ici et consigne ses choix dans [DECISIONS.md](DECISIONS.md).
 
-Avant chaque commit : si `git config user.name` n'est pas `trossi2B`, ou si `git config user.email` n'est pas l'adresse noreply GitHub du compte, s'arrêter avant le commit et le signaler.
+Identité git : voir la règle 4 de CLAUDE.md.
 
 - [x] **1. Fondations** (branche `fondations`) — `CLAUDE.md`, `docs/SPEC.md`, `docs/PLAN.md`, `docs/DECISIONS.md`, `.gitignore`, `.claude/settings.json`. Aucune page.
   - Seule PR fusionnée avant l'existence du test des liens.
