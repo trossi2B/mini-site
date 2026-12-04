@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/Secrets/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "mcp__*"
+    ]
+  }
+}
