@@ -65,3 +65,7 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 - **Téléphone écrit en texte, sans lien `tel:`.** Raison : le site ne contient aucun lien hors de ses pages.
 - **Pas d'e-mail sur la page Contact.** Raison : la spécification ne le prévoit pas, et c'est plus simple ; le domaine `example.com` prévu aux Fondations n'est donc pas utilisé.
 - **Accès décrit en texte (à pied, bus, vélo, accessibilité), sans carte.** Raison : aucun lien externe, aucun service de plans.
+
+## 2026-12-04 — Vérification d'affichage
+
+- **Contrôle Playwright des 3 pages à 375 px et à 1280 px : aucune correction nécessaire.** Pas de défilement horizontal, police minimale 14,4 px (texte courant 16 px), texte limité à environ 62 caractères en grand écran, aucune image (pas de texte alternatif à prévoir), contraste minimal 8,36:1 (seuil WCAG AA 4,5:1). Raison : aucun critère n'échoue, donc ni le CSS ni les pages ne changent ; le tableau complet des valeurs est dans la PR de l'étape 6.
