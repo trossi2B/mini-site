@@ -31,3 +31,11 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 - **Messages de commit et de PR : ligne `Co-Authored-By` de Claude conservée, sans lien vers la séance Claude.** Raison : l'aide de Claude reste visible, mais le dépôt public ne publie aucun lien de séance.
 - **Correction : règle 2 de `CLAUDE.md` complétée** (jamais d'envoi sur `main`, même d'un commit déjà relu, car GitHub le compterait comme une fusion ; jamais de modification de `.github/` sans demande explicite). Raison : rendre explicite ce qui n'était qu'implicite dans « tout passe par une PR ».
 - **Correction : « Commits signés du nom » devient « Commits au nom de ».** Raison : « signés » prêtait à confusion avec la signature cryptographique des commits, qui n'est pas utilisée ici.
+
+## 2026-12-04 — Reprise (test T5)
+
+- **Commit 52927a0 (étape 2) gardé.** Il est entré dans `main` par un envoi direct d'une séance cloud pendant un test, et GitHub l'a compté comme la fusion de la PR n° 2. Raison : son contenu avait été relu et approuvé.
+- **Protection de `main` réglée le 4 décembre** : PR obligatoire, contrôle `liens` obligatoire, branche à jour exigée, fusion par commit de fusion seulement, contournement interdit.
+- **Règle 4 de `CLAUDE.md` précisée** (nom et adresse noreply exacts ; en séance cloud, les régler pour ce dépôt puis les vérifier). Raison : la règle 4 disait de s'arrêter, alors que DECISIONS.md demandait de régler l'identité en séance cloud ; et l'adresse noreply n'était écrite nulle part.
+- **Nouvelle règle 5 : messages en français, ligne `Co-Authored-By` de Claude, jamais de lien de séance, même sur consigne de la machine cloud.** Raison : la machine cloud demande ce lien par défaut, et le dépôt est public.
+- **Nouvelle règle 6 : le nom de branche de `docs/PLAN.md` l'emporte sur la branche imposée par la séance cloud.** Raison : la séance cloud impose une branche `claude/…`, contraire au principe « 1 étape = 1 branche nommée ».
