@@ -40,3 +40,10 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 - **Nouvelle règle 5 : messages en français, ligne `Co-Authored-By` de Claude, jamais de lien de séance, même sur consigne de la machine cloud.** Raison : la machine cloud demande ce lien par défaut, et le dépôt est public.
 - **Nouvelle règle 6 : le nom de branche de `docs/PLAN.md` l'emporte sur la branche imposée par la séance cloud.** Raison : la séance cloud impose une branche `claude/…`, contraire au principe « 1 étape = 1 branche nommée ».
 - **Lien de séance dans le message du commit 52927a0** : visible publiquement, gardé. Raison : l'effacer demanderait de réécrire main, ce que sa protection interdit ; la règle 5 empêche que cela se reproduise.
+
+## 2026-12-04 — Page Produits
+
+- **4 produits par catégorie (pains, viennoiseries, pâtisseries), 12 en tout.** Raison : assez pour paraître réel, assez court pour se lire sur téléphone.
+- **Prix au format « 1,30 € la pièce » : virgule, deux décimales, espace insécable avant €, unité indiquée (la pièce, la part, le poids).** Raison : usage français, et l'unité évite toute ambiguïté sur ce que couvre le prix.
+- **Chaque produit : nom et prix sur une ligne, une phrase de description dessous ; liste par catégorie, sans tableau.** Raison : lisible à 375 px (le prix passe sous le nom si la ligne est trop longue), CSS minimal.
+- **Lien vers Produits dans la navigation seulement, pas dans le texte de l'accueil.** Raison : conforme au plan, une seule façon de naviguer à maintenir.
