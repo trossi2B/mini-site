@@ -12,7 +12,7 @@ Identité git : voir la règle 4 de CLAUDE.md.
   - Droits du workflow limités à la lecture : `permissions: contents: read`.
   - Ensuite, l'utilisateur ajoute ce test comme « status check » obligatoire dans la protection de `main` (Claude lui indique le nom exact du check après son premier passage).
 - [x] **3. Squelette + Accueil** (branche `page-accueil`) — `index.html` + `style.css` : en-tête et navigation, pied de page, balise `viewport`, CSS « mobile d'abord » avec une règle `@media` pour les grands écrans. Les liens vers les pages pas encore créées ne sont ajoutés qu'à leur étape.
-- [ ] **4. Page Produits** (branche `page-produits`) — `produits.html` : pains, viennoiseries, pâtisseries, prix inventés ; lien ajouté dans la navigation.
+- [x] **4. Page Produits** (branche `page-produits`) — `produits.html` : pains, viennoiseries, pâtisseries, prix inventés ; lien ajouté dans la navigation.
 - [ ] **5. Page Contact / infos pratiques** (branche `page-contact`) — `contact.html` : horaires, adresse et téléphone fictifs, accès en texte ; aucun formulaire.
 - [ ] **6. Vérification d'affichage** (branche `finitions`) — contrôle à 375 px et en grand écran, corrections CSS, textes alternatifs, contraste.
 - [ ] **7. Bilan** (branche `bilan`) — `README.md` (comment ouvrir le site en local), ce plan entièrement coché, `DECISIONS.md` à jour.

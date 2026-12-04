@@ -79,6 +79,37 @@ main ul {
   padding-left: 1.25rem;
 }
 
+/* Page Produits : nom et prix sur une ligne, description dessous */
+main ul.produits {
+  padding-left: 0;
+  list-style: none;
+}
+
+.produits li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e3d5c0;
+}
+
+.produits p {
+  margin: 0;
+}
+
+.produit-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+
+.produit-nom {
+  font-weight: bold;
+}
+
+.produit-prix {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
 /* Pied de page */
 .pied {
   padding: 1rem;
