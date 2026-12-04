@@ -16,7 +16,7 @@ Référence : [docs/SPEC.md](docs/SPEC.md) (ce que doit faire le site), [docs/PL
 ## Règles du dépôt (non négociables)
 
 1. **Le dépôt est public : rien de personnel n'y entre, jamais.** Aucun nom réel, e-mail, adresse, téléphone, photo ou chemin de fichier personnel, ni dans les fichiers ni dans les messages de commit ou de PR. Toutes les coordonnées de la boulangerie sont fictives (domaine `example.com`, numéro de téléphone réservé à la fiction).
-2. **`main` est protégée : tout passe par une branche et une demande de fusion (PR).** Claude ne fusionne jamais lui-même, et n'active pas la fusion automatique : c'est l'utilisateur qui fusionne.
+2. **`main` est protégée : tout passe par une branche et une demande de fusion (PR).** Claude ne fusionne jamais lui-même, et n'active pas la fusion automatique : c'est l'utilisateur qui fusionne. Ne jamais envoyer (push) sur main, même un commit déjà relu : GitHub le compterait comme une fusion. Ne jamais modifier .github/ sans demande explicite.
 3. **Le test automatique des liens (GitHub Actions) doit réussir avant chaque fusion.**
 4. Avant tout commit, `git config user.name` doit être `trossi2B` et `git config user.email` doit être l'adresse noreply GitHub du compte (`…@users.noreply.github.com`). Sinon : s'arrêter avant le commit et le signaler.
 
