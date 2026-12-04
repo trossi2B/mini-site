@@ -11,7 +11,7 @@ Avant chaque commit : si `git config user.name` n'est pas `trossi2B`, ou si `git
   - Action lychee **épinglée par l'empreinte complète (SHA) de son commit**, pas par un numéro de version.
   - Droits du workflow limités à la lecture : `permissions: contents: read`.
   - Ensuite, l'utilisateur ajoute ce test comme « status check » obligatoire dans la protection de `main` (Claude lui indique le nom exact du check après son premier passage).
-- [ ] **3. Squelette + Accueil** (branche `page-accueil`) — `index.html` + `style.css` : en-tête et navigation, pied de page, balise `viewport`, CSS « mobile d'abord » avec une règle `@media` pour les grands écrans. Les liens vers les pages pas encore créées ne sont ajoutés qu'à leur étape.
+- [x] **3. Squelette + Accueil** (branche `page-accueil`) — `index.html` + `style.css` : en-tête et navigation, pied de page, balise `viewport`, CSS « mobile d'abord » avec une règle `@media` pour les grands écrans. Les liens vers les pages pas encore créées ne sont ajoutés qu'à leur étape.
 - [ ] **4. Page Produits** (branche `page-produits`) — `produits.html` : pains, viennoiseries, pâtisseries, prix inventés ; lien ajouté dans la navigation.
 - [ ] **5. Page Contact / infos pratiques** (branche `page-contact`) — `contact.html` : horaires, adresse et téléphone fictifs, accès en texte ; aucun formulaire.
 - [ ] **6. Vérification d'affichage** (branche `finitions`) — contrôle à 375 px et en grand écran, corrections CSS, textes alternatifs, contraste.
