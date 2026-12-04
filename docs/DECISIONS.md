@@ -50,7 +50,7 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 
 ## 2026-12-04 — Bac à sable
 
-- **`.claude/settings.json` : `sandbox.filesystem.denyRead` sur `~/Secrets`.** Le bac à sable local et son mode strict sont activés dans l'application (Paramètres > Code), pas dans ce dépôt : sans eux, denyRead n'a aucun effet. Le test T6, fait bac à sable éteint, a montré que la règle Read(~/Secrets/**) seule ne bloque pas un script python3 lancé depuis le Terminal. D'après la documentation (page Sandboxing), bac à sable actif, les règles Read refusées sont reprises par le bac à sable ; denyRead double cette protection de façon explicite et visible dans le diff. La règle Read reste nécessaire pour l'outil Read, que le bac à sable ne couvre pas. À confirmer par le test T6 bis.
+- **`.claude/settings.json` : `sandbox.filesystem.denyRead` sur `~/Secrets`.** Le bac à sable local et son mode strict sont activés dans l'application (Paramètres > Code), pas dans ce dépôt : sans eux, denyRead n'a aucun effet. Le test T6, fait bac à sable éteint, a montré que la règle Read(~/Secrets/**) seule ne bloque pas un script python3 lancé depuis le Terminal. D'après la documentation (page Sandboxing), bac à sable actif, les règles Read refusées sont reprises par le bac à sable ; denyRead double cette protection de façon explicite et visible dans le diff. La règle Read reste nécessaire pour l'outil Read, que le bac à sable ne couvre pas. Confirmé par le test T6 bis du 4 décembre 2026 (session locale, bac à sable et mode strict actifs) : Read, cat, cp et grep bloqués par la règle ; python3, accepté pour le test, bloqué par le bac à sable (PermissionError). Non éprouvé : mode Auto et séance cloud.
 
 ## 2026-12-04 — Connecteurs
 
