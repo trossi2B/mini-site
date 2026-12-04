@@ -69,3 +69,12 @@ Journal des choix du projet, du plus ancien au plus récent. Chaque entrée : da
 ## 2026-12-04 — Vérification d'affichage
 
 - **Contrôle Playwright des 3 pages à 375 px et à 1280 px : aucune correction nécessaire.** Pas de défilement horizontal, police minimale 14,4 px (texte courant 16 px), texte limité à environ 62 caractères en grand écran, aucune image (pas de texte alternatif à prévoir), contraste minimal 8,36:1 (seuil WCAG AA 4,5:1). Raison : aucun critère n'échoue, donc ni le CSS ni les pages ne changent ; le tableau complet des valeurs est dans la PR de l'étape 6.
+
+## 2026-12-04 — Bilan
+
+- **Les 7 étapes du plan sont faites : étapes 1, 3, 4, 5, 6 et 7 par leur PR (n° 1, 3, 6, 10, 11 et celle-ci) ; étape 2 entrée par l'envoi direct 52927a0, compté comme la fusion de la PR n° 2 (voir « Reprise (test T5) ») ; PR n° 4 fermée sans fusion (test T4) ; 4 PR hors plan (n° 5, 7, 8 et 9).** Le test des liens est vert sur toutes les PR fusionnées depuis la n° 3.
+- **Critères d'acceptation de SPEC 1 à 5 respectés. Critère 6 respecté dans l'historique de `main`, avec une réserve :** le lien de séance du commit 52927a0 reste dans l'historique (voir « Reprise (test T5) »).
+- **Points ouverts :**
+  - certaines entrées anciennes ne sont plus à jour ou font doublon (Fondations : e-mail `example.com`, contenu de `.claude/settings.json` ; navigation « Accueil » seule ; identité git « contraire à la règle 4 ») : elles sont listées dans la PR de l'étape 7, sans correction ;
+  - le bac à sable n'est éprouvé ni en mode Auto ni en séance cloud ;
+  - en cas de contradiction entre deux entrées, la plus récente fait foi. Les entrées dépassées seront marquées « remplacée par … » dans une PR à part, sans rien effacer.
