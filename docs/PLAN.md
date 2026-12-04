@@ -6,7 +6,7 @@ Avant chaque commit : si `git config user.name` n'est pas `trossi2B`, ou si `git
 
 - [x] **1. Fondations** (branche `fondations`) — `CLAUDE.md`, `docs/SPEC.md`, `docs/PLAN.md`, `docs/DECISIONS.md`, `.gitignore`, `.claude/settings.json`. Aucune page.
   - Seule PR fusionnée avant l'existence du test des liens.
-- [ ] **2. Test des liens** (branche `ci-liens`) — `.github/workflows/liens.yml`, lancé sur chaque PR vers `main`.
+- [x] **2. Test des liens** (branche `ci-liens`) — `.github/workflows/liens.yml`, lancé sur chaque PR vers `main`.
   - lychee sur les fichiers `.html` et `.md` du dépôt, **liens internes seulement, sans accès à Internet** (option hors ligne de lychee, à vérifier dans sa documentation). Le site n'a aucun lien externe.
   - Action lychee **épinglée par l'empreinte complète (SHA) de son commit**, pas par un numéro de version.
   - Droits du workflow limités à la lecture : `permissions: contents: read`.
